@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SpotifyChafa</string>
+
+<!--    cosos del bak4app-->
+    <string name="back4app_server_url">https://parseapi.back4app.com/</string>
+    <string name="back4app_app_id">IMXIJLsLujhQwBaJZzkuf9XKDYAiKgedyqfmac1O</string>
+    <string name="back4app_client_key">UGIqZkYDT9OpW2Zy4JwwC49Lp3VbQFZ2ITJFOsmk</string>
+</resources>
